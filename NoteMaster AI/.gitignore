@@ -1,0 +1,36 @@
+
+# Xcode build files
+build/
+DerivedData/
+*.xcuserstate
+
+# Xcode user settings
+xcuserdata/
+*.xcuserdatad/
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# API keys and environment files
+.env
+.env.*
+!.env.example
+Secrets.plist
+Config/Secrets.plist
+GoogleService-Info.plist
+
+# Private key files
+*.p8
+*.p12
+*.mobileprovision
+
+# Temporary files
+*.tmp
+*.log
+
